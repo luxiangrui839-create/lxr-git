@@ -1,17 +1,13 @@
 # lxr 的 MSPM0G3507 循迹小车项目集
 
-基于嘉立创「天猛星 MSPM0G3507」开发板（配套 TB6612 扩展板）的循迹小车系列工程。两个项目原先分别放在本仓库的不同分支里，现已拆成独立仓库，代码都在各自的 `main` 分支；本仓库只作为索引与总览。
+基于嘉立创「天猛星 MSPM0G3507」开发板（配套 TB6612 扩展板）的循迹小车系列工程。
 
 ## 项目一览
 
 | 项目 | 仓库 | 定位 |
 |---|---|---|
 | ① 基础循迹小车模板 | [mspm0g3507-line-car](https://github.com/luxiangrui839-create/mspm0g3507-line-car) | 12 路鱼眼灰度 + 循迹 PD / 速度 PI 串级闭环 + OLED 遥测的最小可跑模板，适合作为新工程起点 |
-| ② 2026 电赛 H 题 | [2026-h-line-car](https://github.com/luxiangrui839-create/2026-h-line-car) | 在模板上加入 ICM45686 姿态、任务调度与多套独立参数、陀螺仪转弯，用于比赛任务 |
-
-两个项目是演进关系：② 是在 ① 的提交上继续开发的，基础驱动部分保持一致。
-
-> 历史分支 `line-car` / `26_h_line` 仍保留在本仓库作为备份，后续开发请以两个新仓库为准。
+| ② 2026 电赛 H 题 | [2026-h-line-car](https://github.com/luxiangrui839-create/2026-h-line-car) | 含 ICM45686 姿态、任务调度与多套独立参数、陀螺仪转弯，用于比赛任务 |
 
 ## ① 基础循迹小车模板 · 模块作用
 
@@ -44,4 +40,4 @@
 
 ## 开发环境
 
-CCS / MSPM0 SDK 2.11.0.07 / SysConfig 1.28.0 / TI Arm Clang 5.1.1 LTS / XDS110（SWD）。引脚与外设请在 `empty.syscfg` 中修改，不要手工编辑 `Debug/` 下由 SysConfig 生成的文件；首次上电请按各仓库的 `调试与参数说明.md` 分阶段调试，先架空车轮。
+CCS / MSPM0 SDK 2.11.0.07 / SysConfig 1.28.0 / TI Arm Clang 5.1.1 LTS / XDS110（SWD）。引脚与外设请在 `empty.syscfg` 中修改，不要手工编辑 `Debug/` 下由 SysConfig 生成的文件；首次上电请按 `调试与参数说明.md` 分阶段调试，先架空车轮。
